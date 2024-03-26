@@ -59,3 +59,4 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
+More about Quarto publishing here : <https://quarto.org/docs/publishing/>
