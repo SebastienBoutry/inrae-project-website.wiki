@@ -4,6 +4,7 @@
 
 In the publications.qmd page, the use R packages (httr2, wordcloud2, bid2df and data.table) prior installation on your R session.
 
+`install.packages("markdown");`
 
 `install.packages("httr2");`
 
