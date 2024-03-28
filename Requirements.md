@@ -1,6 +1,7 @@
 ## Quarto 
 
-[Quarto](https://quarto.org/docs/get-started/)
+[Quarto](https://quarto.org/docs/get-started/) installation is required for the use of inrae-project-website template.
+
 
 ## Git
 
