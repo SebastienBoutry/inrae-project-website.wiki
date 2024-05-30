@@ -19,6 +19,8 @@ pages:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
 ```
 
+If you want to use a custom domain name provided by INRAE, see [here](https://github.com/SebastienBoutry/inrae-project-website/wiki/Nom-de-domaine-personnalisé-sous-Gitlab-(ForgeMIA)-avec-INRAE)
+
 ## Github Pages using Github Actions
 
 The following `publish.yml` file has to be placed in `.github/workflow/` :
