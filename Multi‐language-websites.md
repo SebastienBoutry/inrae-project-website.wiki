@@ -1,8 +1,8 @@
+> Auteur : Eric Quinton, Hilaire Drouineau
+
 # Configurer un projet quarto de site web pour supporter le multilangage
 
 Par défaut, Quarto publie les sites web générés à partir de fichiers markdown dans un sous-dossier _docs_. Il est possible d'adapter la configuration pour créer, dans le dossier _docs_, un sous-dossier correspondant à une seconde langue.
-
-La configuration présentée ici a été mise au point par Hilaire Drouineau.
 
 ## Modifier la configuration yaml
 
