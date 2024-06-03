@@ -18,13 +18,23 @@ proposé qui permet de suivre jusqu'à 3 sites gratuitement.
   * aller sur votre compte, dans la rubrique "websites"
   *  cliquer sur "Add website"
 
+![image](https://github.com/SebastienBoutry/inrae-project-website/assets/38720797/bfa2f9b7-a9d7-4cbc-9b45-c3848707b9c3)
+
   * renseigner le nom de votre site (c'est juste un nom qui vous permet de reconnaitre facilement
 votre site si vous en avez plusieurs), et son url (sans http:// ni https://)
 
+![image](https://github.com/SebastienBoutry/inrae-project-website/assets/38720797/f995738d-9248-4ee4-8d21-000cbf4fdcbb)
+
 * une fois cette étape réalisée, vous devriez voir le nom de votre site dans la rubrique "websites",
 cliquez sur edit
+
+![image](https://github.com/SebastienBoutry/inrae-project-website/assets/38720797/94f92fd5-0629-4973-82d7-83fcb386066a)
+
 * allez dans "tracking code" et copier le code qui commence par <script defer ...</script> .
 C'est ce code qu'il faudra insérer dans le site web quarto pour faire le suivi.
+
+![image](https://github.com/SebastienBoutry/inrae-project-website/assets/38720797/c23ca77a-828d-4d01-a2ab-221c3e2ee5f7)
+
 
 ## Mise en place dans le site
 
