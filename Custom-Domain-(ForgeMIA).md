@@ -1,6 +1,6 @@
 > NB : Les exemples ci-dessous sont tirés du déploiement d'un projet nommé `diaspara`. N'oubliez pas d'adapter les commandes à votre projet.
 
-> Auteur : Eric Quinton
+> Auteur : Eric Quinton, David Carayon
 
 # Ajouter un DNS à un site statique Gitlab et générer le certificat
 
@@ -17,7 +17,7 @@ La création de l'entrée DNS est à réaliser via ARIANE : [https://ariane.inra
 Les informations à fournir sont : 
 
 - sous-domaine concerné par la demande : l'adresse finale du site, par exemple : _diaspara.bordeaux-aquitaine.inrae.fr_ ou _monsite.eabx.inrae.fr_ ;
-- choix 2, nom DNS existant à lier à ce nouveau nom : pages.mia.inra.fr
+- choix 2, nom DNS existant à lier à ce nouveau nom : pages-forge.inrae.fr
 
 Donnez quelques explications et les raisons de la création du DNS et mettez en copie le "responsable" du sous-domaine (pour eabx.inrae.fr, l'administrateur des données, par exemple).
 
@@ -90,16 +90,10 @@ La demande de certificat est en général traitée en 2-3 jours (parfois immédi
 
 Une fois que le certificat aura été généré, vous récupérerez deux fichiers : 
 
-- `diaspara_bordeaux-aquitaine_inrae_fr_cert.cer`, qui est le certificat proprement dit
-- `diaspara_bordeaux-aquitaine_inrae_fr_interm.cer`, qui contient l'ensemble des certificats intermédiaires permettant de valider le certificat généré.
+- `diaspara_bordeaux-aquitaine_inrae_fr_cert.pem`, qui est le certificat proprement dit
+- `diaspara_bordeaux-aquitaine_inrae_fr_bundle.pem`, qui contient le certificat ainsi que l'ensemble des certificats intermédiaires permettant de valider le certificat généré.
 
-Vous devez maintenant créer le certificat complet, avec la commande : 
-
-```bash
-cat diaspara_bordeaux-aquitaine_inrae_fr_cert.cer diaspara_bordeaux-aquitaine_inrae_fr_interm.cer > diaspara_bordeaux-aquitaine_inrae_fr_full.cer
-```
-
-C'est donc le contenu de `diaspara_bordeaux-aquitaine_inrae_fr_full.cer` qu'il faudra intégrer dans Gitlab.
+C'est donc le contenu de `diaspara_bordeaux-aquitaine_inrae_fr_bundle.pem` qu'il faudra intégrer dans Gitlab.
 
 ## Intégrer le DNS et le certificat dans Gitlab
 
@@ -107,7 +101,7 @@ Dans votre projet Gitlab, positionnez-vous dans le menu _Déploiement > Pages_. 
 
 - indiquez le dns du site dans la zone _Domaine_ par exemple _diaspara.bordeaux-aquitaine.inrae.fr_
 - ajoutez le certificat et la clé privée. Pour cela, dans un terminal :
-    - affichez le contenu du certificat : `cat diaspara_bordeaux-aquitaine_inrae_fr_full.cer`, copiez-collez le contenu dans le champ correspondant
+    - affichez le contenu du certificat : `cat diaspara_bordeaux-aquitaine_inrae_fr_bundle.cer`, copiez-collez le contenu dans le champ correspondant
     - faites la même chose pour la clé privée : `cat diaspara.key`, et copier-coller.
 
 Si une information est erronée, Gitlab vous affichera une page d'erreur.
